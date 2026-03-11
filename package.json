@@ -1,0 +1,20 @@
+{
+  "name": "artificer",
+  "version": "1.0.0",
+  "description": "Meta-skill for autonomous skill development - understands, digests, reverse-engineers, and forges new skills",
+  "main": "artificer/forge.py",
+  "bin": {
+    "artificer-understand": "artificer/understand.py",
+    "artificer-digest": "artificer/digest.py",
+    "artificer-reverse": "artificer/reverse.py",
+    "artificer-forge": "artificer/forge.py"
+  },
+  "scripts": {
+    "demo": "python3 artificer/demo.py"
+  },
+  "keywords": ["meta-skill", "skill-development", "code-generation"],
+  "author": "Looman-Geobetica",
+  "license": "MIT",
+  "dependencies": {},
+  "python": ">=3.8"
+}
